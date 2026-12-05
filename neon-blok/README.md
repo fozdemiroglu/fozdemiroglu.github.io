@@ -26,7 +26,7 @@ Blokları yerleştir, satırları patlat, yıldız topla! Üç modlu neon blok o
 
 - **💣 Bomba:** Ara sıra bomba gelir; düştüğü ya da bırakıldığı yerde 3×3 alanı patlatır. Blok Yerleştir'de dolu karenin üstüne de bırakılabilir.
 - **⭐ Yıldızlı bloklar:** Bazı blokların üstünde yıldız var; o blok patlayınca yıldız toplarsın. Her oyunun sonunda puanına göre de yıldız kazanırsın (Satır Yarışı'nı bitirmek +3).
-- **🎨 Temalar:** Yıldızlarla yeni blok görünümleri açılır: Neon, Şeker (25 ⭐), Okyanus (60), Ateş (100), Piksel (150), Uzay (220).
+- **🎨 Temalar:** Yıldızlarla yeni blok görünümleri açılır: Neon, Şeker (25 ⭐), Okyanus (60), Ateş (100), Piksel (150), Uzay (220), Orman (300), Gün Batımı (400), Hazine (500).
 
 ## Zorluk
 

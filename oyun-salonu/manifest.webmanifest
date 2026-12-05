@@ -1,7 +1,7 @@
 {
   "name": "FOZ Yapım Oyun Salonu",
   "short_name": "Oyun Salonu",
-  "description": "FOZ Yapım'ın bütün oyunları tek uygulamada. Reklamsız, veri toplamaz, internetsiz çalışır.",
+  "description": "FOZ Yapım'ın bütün oyunları tek uygulamada. Reklamsız, kişisel veri toplamaz, internetsiz çalışır.",
   "id": "/oyun-salonu/",
   "start_url": "./",
   "scope": "./",

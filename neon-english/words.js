@@ -230,7 +230,17 @@ monkey|n|maymun|The monkey is eating a banana.|Maymun bir muz yiyor.
 pink|adj|pembe|My sister has a pink dress.|Kız kardeşimin pembe bir elbisesi var.
 cry|v|ağlamak|Babies cry when they are hungry.|Bebekler acıkınca ağlar.
 brush|v|fırçalamak|Brush your teeth twice a day.|Dişlerini günde iki kez fırçala.
-yesterday|adv|dün|I was at home yesterday.|Dün evdeydim.`,
+yesterday|adv|dün|I was at home yesterday.|Dün evdeydim.
+toothbrush|n|diş fırçası|I need a new toothbrush.|Yeni bir diş fırçasına ihtiyacım var.
+towel|n|havlu|The towel is in the bathroom.|Havlu banyoda.
+soap|n|sabun|Wash your hands with soap.|Ellerini sabunla yıka.
+shower|n|duş|I take a shower every morning.|Her sabah duş alırım.
+spoon|n|kaşık|I eat soup with a spoon.|Çorbayı kaşıkla içerim.
+fork|n|çatal|Can I have a fork, please?|Bir çatal alabilir miyim, lütfen?
+plate|n|tabak|Put the cake on a plate.|Pastayı bir tabağa koy.
+pillow|n|yastık|This pillow is very soft.|Bu yastık çok yumuşak.
+toilet|n|tuvalet|Where is the toilet, please?|Tuvalet nerede, lütfen?
+sock|n|çorap (teki)|I can't find my other sock.|Diğer çorabımı bulamıyorum.`,
 
 A2: `airport|n|havalimanı|We arrived at the airport early.|Havalimanına erken vardık.
 ticket|n|bilet|I bought a ticket for the concert.|Konser için bir bilet aldım.
@@ -467,7 +477,17 @@ surprised|adj|şaşırmış|I was surprised to see him there.|Onu orada görünc
 lazy|adj|tembel|My cat is very lazy.|Kedim çok tembel.
 shy|adj|utangaç|She is shy with new people.|Yeni insanlara karşı utangaç.
 exercise|v|egzersiz yapmak|I exercise three times a week.|Haftada üç kez egzersiz yaparım.
-turn on|phr|açmak (cihaz, ışık)|Can you turn on the light?|Işığı açabilir misin?`,
+turn on|phr|açmak (cihaz, ışık)|Can you turn on the light?|Işığı açabilir misin?
+laundry|n|çamaşır (yıkanacak)|I do the laundry on Saturdays.|Cumartesileri çamaşır yıkarım.
+groceries|n|market alışverişi, erzak|She carried the groceries into the kitchen.|Market alışverişini mutfağa taşıdı.
+pharmacy|n|eczane|Is there a pharmacy near here?|Buralarda bir eczane var mı?
+dishwasher|n|bulaşık makinesi|Please put the plates in the dishwasher.|Lütfen tabakları bulaşık makinesine koy.
+vacuum cleaner|n|elektrikli süpürge|Our vacuum cleaner is very loud.|Elektrikli süpürgemiz çok gürültülü.
+alarm clock|n|çalar saat|My alarm clock rings at six.|Çalar saatim altıda çalar.
+tidy|adj|düzenli, toplu|Please keep your room tidy.|Lütfen odanı düzenli tut.
+queue|n|kuyruk, sıra|There was a long queue at the bank.|Bankada uzun bir kuyruk vardı.
+do the dishes|phr|bulaşık yıkamak|It's my turn to do the dishes tonight.|Bu akşam bulaşık yıkama sırası bende.
+iron|v|ütülemek|I iron my shirts on Sunday evening.|Gömleklerimi pazar akşamı ütülerim.`,
 
 B1: `achieve|v|başarmak, ulaşmak|You can achieve your goals if you work hard.|Çok çalışırsan hedeflerine ulaşabilirsin.
 advice|n|tavsiye|Can you give me some advice?|Bana biraz tavsiye verebilir misin?
@@ -690,7 +710,19 @@ brilliant|adj|harika, parlak|What a brilliant idea!|Ne harika bir fikir!
 disgusting|adj|iğrenç|This coffee tastes disgusting.|Bu kahvenin tadı iğrenç.
 exchange|v|değiştirmek, takas etmek|Can I exchange this shirt for a bigger size?|Bu gömleği daha büyük bir bedenle değiştirebilir miyim?
 recycle|v|geri dönüştürmek|We recycle paper and glass.|Kâğıdı ve camı geri dönüştürüyoruz.
-get over|phr|atlatmak, üstesinden gelmek|It took her weeks to get over the flu.|Gribi atlatması haftalar sürdü.`,
+get over|phr|atlatmak, üstesinden gelmek|It took her weeks to get over the flu.|Gribi atlatması haftalar sürdü.
+meeting|n|toplantı|The meeting starts at ten o'clock.|Toplantı saat onda başlıyor.
+invoice|n|fatura|We will send you the invoice tomorrow.|Faturayı size yarın göndereceğiz.
+agenda|n|gündem|What is on the agenda today?|Bugün gündemde ne var?
+manager|n|müdür, yönetici|I asked my manager for a day off.|Müdürümden bir gün izin istedim.
+promotion|n|terfi|She got a promotion after two years.|İki yıl sonra terfi aldı.
+client|n|müşteri (hizmet alan)|Our biggest client is visiting next week.|En büyük müşterimiz gelecek hafta ziyarete geliyor.
+supplier|n|tedarikçi|We changed our paper supplier last month.|Geçen ay kâğıt tedarikçimizi değiştirdik.
+employee|n|çalışan, personel|Each employee gets twenty days of holiday.|Her çalışan yirmi gün izin alır.
+employer|n|işveren|My employer pays for my training.|İşverenim eğitimimin parasını ödüyor.
+hire|v|işe almak|We need to hire two new designers.|İki yeni tasarımcı işe almamız gerekiyor.
+overtime|n|fazla mesai|He worked overtime to finish the project.|Projeyi bitirmek için fazla mesai yaptı.
+sales|n|satışlar|Our sales increased this month.|Bu ay satışlarımız arttı.`,
 
 B2: `accomplish|v|başarmak, tamamlamak|It took months to accomplish the task.|Görevi tamamlamak aylar sürdü.
 acknowledge|v|kabul etmek|He refused to acknowledge his mistake.|Hatasını kabul etmeyi reddetti.
@@ -906,7 +938,21 @@ obtain|v|elde etmek, almak|You need to obtain a visa first.|Önce vize almanız 
 undertake|v|üstlenmek|The company will undertake the project.|Şirket projeyi üstlenecek.
 precaution|n|önlem|Take every precaution against fire.|Yangına karşı her türlü önlemi al.
 readily|adv|kolayca, seve seve|The information is readily available online.|Bilgiye internetten kolayca ulaşılabilir.
-come across|phr|rastlamak|You might come across some useful tips in this book.|Bu kitapta bazı faydalı ipuçlarına rastlayabilirsin.`,
+come across|phr|rastlamak|You might come across some useful tips in this book.|Bu kitapta bazı faydalı ipuçlarına rastlayabilirsin.
+stakeholder|n|paydaş|Every stakeholder was invited to the planning meeting.|Her paydaş planlama toplantısına davet edildi.
+revenue|n|gelir, hasılat|The company's revenue grew by ten percent.|Şirketin geliri yüzde on arttı.
+turnover|n|ciro; personel devir oranı|Staff turnover is high in this sector.|Bu sektörde personel devir oranı yüksek.
+shareholder|n|hissedar, ortak|The shareholder meeting is held every March.|Hissedarlar toplantısı her mart yapılır.
+merger|n|şirket birleşmesi|The merger created the largest bank in the country.|Birleşme ülkenin en büyük bankasını oluşturdu.
+outsource|v|dış kaynağa vermek|Many firms outsource their IT support.|Birçok firma BT desteğini dış kaynağa veriyor.
+procurement|n|satın alma, tedarik|All purchases must go through procurement.|Tüm alımlar satın alma biriminden geçmelidir.
+workforce|n|iş gücü|Women make up half of our workforce.|Kadınlar iş gücümüzün yarısını oluşturuyor.
+benchmark|n|ölçüt, kıyaslama noktası|These results will be our benchmark for next year.|Bu sonuçlar gelecek yıl için ölçütümüz olacak.
+delegate|v|yetki ya da görev devretmek|A good manager knows how to delegate tasks.|İyi bir yönetici görev devretmeyi bilir.
+entrepreneur|n|girişimci|He became a successful entrepreneur at thirty.|Otuz yaşında başarılı bir girişimci oldu.
+quarterly|adj|üç aylık|We are preparing the quarterly report.|Üç aylık raporu hazırlıyoruz.
+compliance|n|mevzuata uyum|The bank hired a new compliance officer.|Banka yeni bir uyum görevlisi işe aldı.
+audit|n|denetim|The annual audit starts next Monday.|Yıllık denetim önümüzdeki pazartesi başlıyor.`,
 
 C1: `abolish|v|kaldırmak (yasa, kural)|Many countries have voted to abolish the death penalty.|Birçok ülke idam cezasını kaldırmak için oy verdi.
 accountable|adj|hesap verebilir, sorumlu|Politicians must be held accountable for their decisions.|Politikacılar kararlarından sorumlu tutulmalıdır.
@@ -1129,7 +1175,21 @@ tenacious|adj|azimli, inatçı|You have to be tenacious to succeed in business.|
 circumvent|v|atlatmak, delmek (kural)|They found a way to circumvent the rules.|Kuralları delmenin bir yolunu buldular.
 exhilarating|adj|coşku verici|The roller coaster ride was exhilarating.|Hız treni insanı coşturuyordu.
 ostensibly|adv|görünüşte|He was ostensibly there to help.|Görünüşte yardım etmek için oradaydı.
-turn a blind eye|phr|görmezden gelmek|The manager decided to turn a blind eye to the mistake.|Müdür hatayı görmezden gelmeye karar verdi.`
+turn a blind eye|phr|görmezden gelmek|The manager decided to turn a blind eye to the mistake.|Müdür hatayı görmezden gelmeye karar verdi.
+due diligence|phr|durum tespiti, özenli inceleme|Investors carried out due diligence before the deal.|Yatırımcılar anlaşmadan önce durum tespiti yaptı.
+leverage|v|avantaj olarak kullanmak|We should leverage our experience in new markets.|Deneyimimizi yeni pazarlarda avantaja çevirmeliyiz.
+liquidity|n|likidite, nakit akışkanlığı|The firm faced serious liquidity problems last year.|Firma geçen yıl ciddi likidite sorunları yaşadı.
+synergy|n|sinerji|The two teams created real synergy together.|İki ekip birlikte gerçek bir sinerji yarattı.
+acquisition|n|satın alma, devralma|The acquisition was completed in only three months.|Devralma yalnızca üç ayda tamamlandı.
+bottom line|phr|net kâr; işin özü|Rising costs are hurting our bottom line.|Artan maliyetler net kârımıza zarar veriyor.
+scalability|n|ölçeklenebilirlik|Investors asked about the scalability of the business.|Yatırımcılar işin ölçeklenebilirliğini sordu.
+contingency|n|olası durum, beklenmedik hâl|We set aside money for every contingency.|Her olası durum için para ayırdık.
+accountability|n|hesap verebilirlik|Clear roles improve accountability in a team.|Net roller bir ekipte hesap verebilirliği artırır.
+remuneration|n|ücret, maaş ve yan haklar|The board reviewed the directors' remuneration.|Yönetim kurulu yöneticilerin ücretlerini gözden geçirdi.
+collateral|n|teminat|The bank asked for collateral before approving the loan.|Banka krediyi onaylamadan önce teminat istedi.
+insolvency|n|ödeme güçlüğü, iflas hâli|The company was close to insolvency.|Şirket iflasın eşiğindeydi.
+depreciation|n|amortisman, değer kaybı|Depreciation reduces the value of our machines each year.|Amortisman makinelerimizin değerini her yıl düşürüyor.
+streamline|v|sadeleştirip verimli hale getirmek|We need to streamline the approval process.|Onay sürecini sadeleştirmemiz gerekiyor.`
 };
 
 window.VERBS = `be|was/were|been|olmak|1
