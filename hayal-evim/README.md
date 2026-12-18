@@ -6,15 +6,22 @@
 
 **FOZ Yapım sunar · Fatih Özdemiroğlu**
 
-Küçük çocuklar için bir hayal evi oyunu. Çocuk önce kendi karakterini yapar, sonra evinin dört odasını istediği gibi döşer ve eşyalarla oynar. Kaybetmek, puan ve süre yok. Ücretsiz ve reklamsızdır, hesap gerektirmez, veri toplamaz, internetsiz çalışır. Tek `index.html` dosyasından oluşur, harici kütüphane kullanmaz.
+Küçük çocuklar için bir hayal evi oyunu. Çocuk önce kendi karakterini ve ailesini yapar, sonra evinin dört odasını istediği gibi döşer ve eşyalarla oynar. Kaybetmek, puan ve süre yok. Ücretsiz ve reklamsızdır, hesap gerektirmez, veri toplamaz, internetsiz çalışır. Tek `index.html` dosyasından oluşur, harici kütüphane kullanmaz.
 
 - **Karakter Stüdyosu:**
   - 6 saç modeli: kısa, uzun, kıvırcık, topuz, kirpi, şapkalı.
   - Saç ve ten renkleri, tişört rengi ve deseni.
   - Pantolon, şort veya etek; ayakkabı rengi.
   - Aksesuarlar: gözlük, güneş gözlüğü, taç, süper kahraman pelerini, papyon.
+  - Aksesuarlar arasında kravat, kolye, bıyık, sakal ve emzik de var. Yeni saç modeli: kel.
   - 5 yüz ifadesi, isim ve 🎲 Rastgele düğmesi.
   - Karaktere dokununca yüzü değişir. Stüdyoya her an sağ üstteki **Karakterim** düğmesiyle dönülür.
+- **Ailem:** Stüdyonun üstünden **Anne, Baba, Kardeş, Bebek, Nine ve Dede** seçilip ayrı ayrı giydirilir. Büyükler uzun boylu, bebek minicik çizilir.
+  - Anne ve baba baştan evdedir (anne mutfakta, baba salonda). Diğerleri **🏠 Evde olsun** ile eve getirilir.
+  - Her aile üyesi kendi odasında durur: biri mutfakta, biri bahçede olabilir. **🏘️ Evim** haritasında kimin nerede olduğu görünür.
+  - **👪 Ailem** düğmesinden aile üyesi bulunduğun odaya **📣 Çağrılır**. **🚶 Benimle gelsin** seçilirse oda değiştirince peşinden gelir.
+  - Aile üyeleri de sürüklenir; koltuğa, kanepeye birlikte oturur, yatakta uyur, yemek yer, kaydıraktan kayar. Dokununca konuşurlar.
+  - Bir aile üyesini seçip **Karakterim**'e basınca stüdyo doğrudan onu açar.
 - **4 geniş oda:** Salon, Mutfak, Yatak Odası ve Bahçe. 16 duvar deseni (yıldızlı, çizgili, kalpli, uzay, gökyüzü…) ve 9 zemin (ahşap parke, yeşil çim, renkli halı…) var.
   - Odalar ekranın iki katı genişliğindedir; parmakla, fare tekerleğiyle, ◀ ▶ düğmeleriyle ya da klavyenin ok tuşlarıyla sağa sola kaydırılır.
   - Odanın ucundan çekmeye devam edince yandaki odaya geçilir. Geçiş efekti menüden seçilir: **3D Küp** ya da **2D Kaydırma**. Karakter de yanında gelir.
