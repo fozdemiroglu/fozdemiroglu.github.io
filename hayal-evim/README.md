@@ -6,7 +6,7 @@
 
 **FOZ Yapım sunar · Fatih Özdemiroğlu**
 
-Küçük çocuklar için bir hayal evi oyunu. Çocuk önce kendi karakterini ve ailesini yapar, sonra evinin dört odasını istediği gibi döşer ve eşyalarla oynar. Kaybetmek, puan ve süre yok. Ücretsiz ve reklamsızdır, hesap gerektirmez, veri toplamaz, internetsiz çalışır. Tek `index.html` dosyasından oluşur, harici kütüphane kullanmaz.
+Küçük çocuklar için bir hayal evi oyunu. Çocuk önce kendi karakterini ve ailesini yapar, sonra evinin dört odasını, bahçesini ve dışarıdaki oyun parkıyla AVM'yi istediği gibi döşer ve eşyalarla oynar. Kaybetmek, puan ve süre yok. Ücretsiz ve reklamsızdır, hesap gerektirmez, veri toplamaz, internetsiz çalışır. Tek `index.html` dosyasından oluşur, harici kütüphane kullanmaz.
 
 - **Karakter Stüdyosu:**
   - 6 saç modeli: kısa, uzun, kıvırcık, topuz, kirpi, şapkalı.
@@ -22,13 +22,17 @@ Küçük çocuklar için bir hayal evi oyunu. Çocuk önce kendi karakterini ve 
   - **👪 Ailem** düğmesinden aile üyesi bulunduğun odaya **📣 Çağrılır**. **🚶 Benimle gelsin** seçilirse oda değiştirince peşinden gelir.
   - Aile üyeleri de sürüklenir; koltuğa, kanepeye birlikte oturur, yatakta uyur, yemek yer, kaydıraktan kayar. Dokununca konuşurlar.
   - Bir aile üyesini seçip **Karakterim**'e basınca stüdyo doğrudan onu açar.
-- **4 geniş oda:** Salon, Mutfak, Yatak Odası ve Bahçe. 16 duvar deseni (yıldızlı, çizgili, kalpli, uzay, gökyüzü…) ve 9 zemin (ahşap parke, yeşil çim, renkli halı…) var.
+- **4 geniş oda ve dışarısı:** Salon, Mutfak, Yatak Odası ve Bahçe. Bahçenin ilerisinde **🛝 Oyun Parkı** (salıncak, kaydırak, atlıkarınca, tahterevalli, tırmanma kulesi, kum havuzu, dondurma arabası), onun da ilerisinde **🏬 AVM ve Otopark** (oyuncakçılı, dondurmacılı AVM binası, otopark çizgileri, arabalar, taksi, trafik lambası, yaya geçidi) var.
+  - 17 duvar deseni (yıldızlı, çizgili, kalpli, uzay, gökyüzü, şehir…) ve 15 zemin var. Zeminlerde ahşap parke, yeşil çim ve halıların yanında **asfalt yol, otopark, kaldırım, oyun parkı zemini, parlak mermer** ve **yol desenli halı** da bulunur. Her odanın ve dış alanın zemini ayrı ayrı değiştirilir.
+  - **Halılar:** Yuvarlak, çizgili, **yol desenli** (evler, ağaçlar, kavşak), **yarış pisti**, **futbol sahası** ve **gökkuşağı** halıları var. Halıya dokununca deseni sırayla değişir.
+  - **🏙️ Şehir** sekmesinde düz yol, kavşak ve yaya geçidi parçaları var. Halının ya da yerin üstüne dizip yol yapılır, oyuncak arabalar üstünde gezdirilir. Yol parçasına dokununca türü değişir.
+  - Trafik lambasına dokununca kırmızı, sarı, yeşil yanar. Dondurma arabasına dokununca dondurma verir; arabalar korna çalıp biraz ilerler.
   - Odalar ekranın iki katı genişliğindedir; parmakla, fare tekerleğiyle, ◀ ▶ düğmeleriyle ya da klavyenin ok tuşlarıyla sağa sola kaydırılır.
   - Odanın ucundan çekmeye devam edince yandaki odaya geçilir. Geçiş efekti menüden seçilir: **3D Küp** ya da **2D Kaydırma**. Karakter de yanında gelir.
   - Üstteki oda düğmeleri eskisi gibi çalışır. **🏘️ Evim** düğmesi bütün evi yukarıdan, odaların küçük resimleriyle gösterir; bir odaya dokununca oraya gidilir.
   - 🔍 düğmesi bütün odayı tek ekranda gösterir. Eşya sürüklenirken ekranın kenarına gelinirse oda kendiliğinden kayar.
   - Eski kayıtlar yeni geniş odaya kendiliğinden taşınır; eşyalar odanın ortasında durur, yanlar yeni eşyalara kalır.
-- **240'tan fazla eşya, 5 kategoride:** Mobilya, Eğlence, Mutfak, Oyuncak & Hayvan, Bahçe. Kategoriler alt başlıklara ayrılmıştır (Koltuk, Kanepe, Sandalye · Ekran ve Oyun · Müzik · Hayvanlar · Oyuncaklar · Taşıtlar…).
+- **240'tan fazla eşya, 6 kategoride:** Mobilya, Eğlence, Mutfak, Oyuncak & Hayvan, Bahçe, Şehir. Kategoriler alt başlıklara ayrılmıştır (Koltuk, Kanepe, Sandalye · Ekran ve Oyun · Müzik · Hayvanlar · Oyuncaklar · Taşıtlar…).
   - **Oturma eşyaları:** 5 renkte kanepe, ikili koltuk, 3 berjer, 2 armut koltuk, 2 puf, oyuncu koltuğu, sallanan sandalye, ahşap ve çocuk sandalyesi, tabure, bar taburesi, mama sandalyesi, kral tahtı ve park bankı. Karakter hepsine oturur.
   - **Eğlence:** büyük ekran TV, oyun makinesi (dokununca mini oyunlar açılır), disko topu (oda renkli ışıklarla dans eder), sihirbaz şapkası (içinden tavşan çıkar), sihirli küre, konfeti, projektör, saksafon, banjo, akordeon, darbuka, masa tenisi, futbol kalesi, dünya küresi ve daha fazlası.
   - **Hayvanlar:** kaniş, kuzu, inek (süt verir), at, lama, maymun, fil (hortumuyla su püskürtür), zürafa, panda, aslan, kanguru, penguen, baykuş, flamingo, yunus, ahtapot, yengeç, fare; köpek kulübesi, yüzen balıklı akvaryum, kuş kafesi ve mama kabı.
